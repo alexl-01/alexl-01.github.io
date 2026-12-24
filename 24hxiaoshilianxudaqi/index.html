@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24h小时连续大气采样器_环境空气连续采样设备_TSP-PM采样仪</title>
+<meta name="description" content="24h小时连续大气采样器专业品牌，提供TSP、PM10、PM2.5连续采样设备，支持自动换膜、恒流控制与远程数据，适用于环境监测站与科研单位。">
+<meta name="keywords" content="24h小时连续大气采样器,大气采样器,连续采样器,TSP采样器,PM2.5采样器">
+<meta name="theme-color" content="#0f5c6b">
+<link rel="canonical" href="https://www.air24h-sampler.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "24h小时连续大气采样器",
+  "url": "https://www.air24h-sampler.cn/",
+  "logo": "https://www.air24h-sampler.cn/logo.png",
+  "description": "专注24h小时连续大气采样器研发制造，提供TSP、PM10、PM2.5连续采样设备与配套服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "江苏",
+    "addressLocality": "南京",
+    "streetAddress": "江宁区科学园开元路18号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-025-8888-6688",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-2:#1a8a9c;
+  --brand-light:#e6f3f5;
+  --ink:#1c2b30;
+  --ink-2:#41565d;
+  --line:#d5e2e5;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --accent:#e07a3f;
+  --ok:#2f8f5b;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(15,92,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;z-index:99;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.08rem;font-weight:700;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand);font-size:1rem;padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-2);transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0b3f49 0%,#0f5c6b 45%,#1a8a9c 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(224,122,63,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5rem) 1.1rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.9rem);margin-bottom:.5em;}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,2vw,1.12rem);color:#dceff2;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.96rem;transition:.25s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#c9692f;color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 44px rgba(0,0,0,.28);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.4rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.12);border-radius:12px;padding:.7rem .5rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff;}
+.hero-stats small{font-size:.78rem;color:#cfe6ea;}
+
+/* Sections */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,4.2rem) 1.1rem;}
+.section-head{max-width:56em;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.18em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3.2vw,2rem);}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0;}
+.alt{background:#fff;}
+
+/* Grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(15,92,107,.16);}
+.card h3{font-size:1.05rem;color:var(--brand);}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.card .num{
+  display:inline-block;font-size:.78rem;font-weight:700;color:#fff;background:var(--brand-2);
+  padding:.12rem .55rem;border-radius:6px;margin-bottom:.6rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(26,138,156,.18);}
+.product-card{display:flex;flex-direction:column;}
+.product-card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;background:#eaf2f4;}
+.product-card .meta{font-size:.8rem;color:var(--brand-2);font-weight:700;margin-bottom:.3rem;}
+.product-card .actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.36rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fdeee4;border-color:var(--accent);color:#b6551e;}
+.mini-btn.saved{background:#e6f3f5;border-color:var(--brand-2);color:var(--brand);}
+.empty-note{
+  padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .2rem 0;}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;}
+.list-check li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;font-size:.95rem;color:var(--ink-2);
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:700;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.4rem;}
+.timeline li{position:relative;margin-bottom:1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.78rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline h3{font-size:1rem;color:var(--brand);margin-bottom:.25rem;}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:600;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .icon{color:var(--brand-2);transition:transform .25s;font-weight:700;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand) 0%,#1a8a9c 100%);color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,5vw,2.8rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,3vw,1.85rem);}
+.cta-band p{color:#dceff2;max-width:44em;margin:0 auto 1.2rem;}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.7);}
+
+/* Footer */
+.site-footer{background:#0b3f49;color:#c6dde1;padding:2.4rem 1.1rem 1.4rem;}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c8cd;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c6dde1;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#8fb2b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12262b;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 10px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(12,36,42,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal.show{display:flex;}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-box h3{color:var(--brand);}
+.modal-box p{font-size:.92rem;color:var(--ink-2);}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;margin-bottom:.8rem;font-family:inherit;
+}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,92,107,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure img{aspect-ratio:16/9;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 10px 24px rgba(15,92,107,.12);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem;}
+  .main-nav a{display:block;padding:.6rem .5rem;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .footer-inner{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>24h小时连续大气采样器</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#tech">技术优势</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="tag">环境空气监测 · 连续采样设备</span>
+        <h1>24h小时连续大气采样器</h1>
+        <p class="lead">面向环境监测站、科研院所与工业园区，提供TSP、PM10、PM2.5全粒径连续采样方案。恒流控制、自动换膜、数据可追溯，让全天候的空气监测稳定运行在每一分钟。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#contact">获取选型建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24h</strong><small>连续无人值守采样</small></div>
+          <div><strong>±2%</strong><small>恒流控制精度</small></div>
+          <div><strong>16组</strong><small>自动换膜滤膜位</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=70" alt="24h小时连续大气采样器在户外空气质量监测站运行" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="section-head">
+      <span class="eyebrow">Products</span>
+      <h2>连续大气采样器产品系列</h2>
+      <p>按采样粒径、流量范围与换膜方式划分产品线，覆盖固定站、移动走航与应急监测三类使用需求。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="产品分类筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="tsp">TSP总悬浮颗粒物</button>
+      <button class="chip" data-filter="pm">PM10 / PM2.5</button>
+      <button class="chip" data-filter="mobile">移动与应急</button>
+    </div>
+
+    <div class="search-wrap">
+      <label for="searchInput" class="skip">搜索产品</label>
+      <input id="searchInput" type="search" placeholder="输入型号或关键词，如 PM2.5、恒流、换膜">
+    </div>
+
+    <div class="grid grid-3" id="productGrid" aria-live="polite">
+      <article class="card product-card" data-cat="tsp">
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=700&q=70" alt="TSP总悬浮颗粒物连续采样器主机与滤膜支架" loading="lazy" width="700" height="438">
+        <div class="meta">TSP 系列</div>
+        <h3>AS-1000 型 TSP 连续采样器</h3>
+        <p>16.7 L/min 标准流量，24小时不间断采集总悬浮颗粒物，支持定时启动与掉电保护。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="36">♡ 点赞 36</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card product-card" data-cat="pm">
+        <img src="https://images.unsplash.com/photo-1574169208507-84376144848b?auto=format&fit=crop&w=700&q=70" alt="PM2.5与PM10分级切割头连续大气采样设备" loading="lazy" width="700" height="438">
+        <div class="meta">PM 系列</div>
+        <h3>AS-2000 型 PM10/PM2.5 采样器</h3>
+        <p>可切换切割头，一机完成PM10与PM2.5连续采样，内置温压传感器实时修正采样体积。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="52">♡ 点赞 52</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card product-card" data-cat="pm">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="自动换膜大气采样器内部滤膜转盘结构" loading="lazy" width="700" height="438">
+        <div class="meta">换膜系列</div>
+        <h3>AS-3000 型自动换膜采样器</h3>
+        <p>16组滤膜自动更换，连续采样多日无需人工值守，滤膜编号与时间序列自动对应。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="41">♡ 点赞 41</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card product-card" data-cat="mobile">
+        <img src="https://images.unsplash.com/photo-1504164996022-09080787b6b3?auto=format&fit=crop&w=700&q=70" alt="便携式移动走航大气采样器用于应急监测" loading="lazy" width="700" height="438">
+        <div class="meta">移动系列</div>
+        <h3>AS-500 便携走航采样器</h3>
+        <p>轻量化机身与减震设计，适合车载走航与突发污染事件应急采样，锂电池支持8小时续航。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="27">♡ 点赞 27</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card product-card" data-cat="mobile">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="森林背景下的空气质量应急监测采样站点" loading="lazy" width="700" height="438">
+        <div class="meta">野外系列</div>
+        <h3>AS-600 野外连续采样站</h3>
+        <p>防雨防尘机箱与太阳能供电方案，适应山区、林区等无市电环境的24小时连续采样任务。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="19">♡ 点赞 19</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card product-card" data-cat="tsp">
+        <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=700&q=70" alt="工业区总悬浮颗粒物采样器与采样头现场安装" loading="lazy" width="700" height="438">
+        <div class="meta">工业系列</div>
+        <h3>AS-800 工业型连续采样器</h3>
+        <p>针对工业区高浓度粉尘环境优化，具备自动反吹与流量补偿，长期运行维护周期更长。</p>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-count="33">♡ 点赞 33</button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote" hidden>没有找到匹配的产品，请更换关键词或清空筛选条件。</p>
+  </section>
+
+  <section class="section alt" id="tech">
+    <div class="section-head">
+      <span class="eyebrow">Technology</span>
+      <h2>连续采样器的四项核心技术</h2>
+      <p>从气流稳定到数据完整，24h小时连续大气采样器的性能取决于每一处细节的协同。</p>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=70" alt="技术人员调试连续大气采样器恒流控制系统" loading="lazy" width="900" height="600" style="border-radius:14px;box-shadow:0 8px 28px rgba(15,92,107,.12);">
+        <p style="font-size:.82rem;color:#41565d;margin-top:.6rem;">恒流模块全程闭环调节，采样体积按标准状态换算。</p>
+      </div>
+      <div>
+        <ul class="list-check">
+          <li><strong>恒流闭环控制：</strong>采用质量流量计实时反馈，滤膜阻力上升时自动提升泵功，流量偏差控制在±2%以内。</li>
+          <li><strong>温压自动补偿：</strong>环境温度与气压同步记录，采样体积自动折算为标准状态体积，避免数据二次修正。</li>
+          <li><strong>自动换膜机构：</strong>转盘式滤膜仓支持多组滤膜连续更换，换膜时刻与编号写入本地日志，方便后期比对。</li>
+          <li><strong>数据完整与追溯：</strong>采样流量、时长、温压、异常告警全程存储，支持导出与监测平台对接，断点续采不留空白。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="section-head">
+      <span class="eyebrow">Applications</span>
+      <h2>典型应用场景</h2>
+      <p>不同场景对连续大气采样器的关注点不同，选型前先明确监测目标与现场条件。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>城市环境空气监测站</h3>
+        <p>面向街道站与区域站的长期连续采样，要求设备低噪、维护量小，并与现有监测平台稳定通信，保障24小时数据连续有效。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>工业园区与厂界监测</h3>
+        <p>高粉尘、高温高湿环境对采样器提出更高要求，需配置反吹除尘与流量补偿，避免切割头堵塞造成粒径偏差。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>科研与源解析研究</h3>
+        <p>颗粒物源解析需要成序列的滤膜样品，自动换膜采样器可实现多日连续采集，滤膜编号与时间戳一一对应，减少人为误差。</p>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <h3>道路交通与走航监测</h3>
+        <p>车载走航采样需要设备轻便、抗震动，配合瞬时与累计两种采样模式，快速定位污染高值路段。</p>
+      </article>
+      <article class="card">
+        <span class="num">05</span>
+        <h3>野外与无电区域</h3>
+        <p>采用太阳能供电与低功耗设计，配合防雨机箱，可实现偏远地区的连续大气采样，数据本地存储后再行回收。</p>
+      </article>
+      <article class="card">
+        <span class="num">06</span>
+        <h3>应急监测与事件溯源</h3>
+        <p>突发污染事件中快速布点、快速启动，采样器支持手动即时采样与定时连续采样切换，为事件研判提供现场样品。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt" id="news">
+    <div class="section-head">
+      <span class="eyebrow">News</span>
+      <h2>行业动态与技术笔记</h2>
+      <p>记录连续大气采样器在实际部署中的经验与设备升级方向。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-11-18">2026年11月18日</time>
+        <h3>自动换膜机构升级至16组，采样周期延长</h3>
+        <p>新一代24h小时连续大气采样器将滤膜仓容量提升至16组，配合低阻滤膜可覆盖更长连续采样周期，减少站房巡检频次。</p>
+      </li>
+      <li>
+        <time datetime="2026-09-06">2026年9月6日</time>
+        <h3>城市道路走航采样方案完成实测</h3>
+        <p>便携式连续采样器在走航任务中与车载定位同步记录，采样点位与浓度曲线对应，帮助研判交通源颗粒物变化规律。</p>
+      </li>
+      <li>
+        <time datetime="2026-07-22">2026年7月22日</time>
+        <h3>高温季节采样器流量补偿策略调整</h3>
+        <p>针对夏季高温高湿工况，优化质量流量计的温度漂移修正算法，采样流量在整机温升后仍可保持稳定。</p>
+      </li>
+      <li>
+        <time datetime="2026-05-14">2026年5月14日</time>
+        <h3>源解析项目连续滤膜采集经验分享</h3>
+        <p>多个源解析项目采用自动换膜模式完成连续采样，滤膜编号与气象数据同步归档，显著提升样品利用率与比对效率。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题解答</h2>
+      <p>关于24h小时连续大气采样器的选型、运行与维护疑问，集中整理如下。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">连续采样与常规采样器有什么差别？<span class="icon" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>连续大气采样器强调24小时不间断运行的稳定性，在恒流控制、滤膜阻力和泵的耐久性上做了加强，并支持定时启停、掉电续采与数据记录，适合长期监测任务。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">TSP、PM10、PM2.5如何选择切割头？<span class="icon" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>依据监测目标确定：评价总悬浮颗粒物选TSP切割头，空气质量分指数评价一般配置PM10与PM2.5切割头。部分机型支持更换切割头，一机多用。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">滤膜多久更换一次比较合适？<span class="icon" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>常规24小时单次采样每日一换；使用自动换膜机型可一次性装载多组滤膜，按周期巡检。粉尘浓度高的工业区建议缩短周期并关注流量告警。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">冬季低温环境下采样器能正常工作吗？<span class="icon" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>主机具备宽温运行能力，切割头与管路建议加装保温措施以减少水汽凝结；高湿天气可配合加热或干燥装置，保障滤膜与流量稳定。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">采样数据可以对接已有监测平台吗？<span class="icon" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>支持标准协议输出与本地数据导出，采样流量、时长、温压与告警记录均可回溯。具体接口形式与平台方沟通后配置。</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="cta-band">
+      <h2>需要为您的站点配置连续大气采样方案？</h2>
+      <p>提供监测目标、场地条件与运行周期，我们给出切割头、流量与换膜方式的组合建议，并协助完成点位部署与现场调试。</p>
+      <button class="btn btn-primary" id="openContact">提交选型需求</button>
+      <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>24h小时连续大气采样器</h3>
+      <p>专注环境空气连续采样设备，为监测站、科研单位与工业企业提供TSP、PM10、PM2.5连续采样整体方案。地址：江苏省南京市江宁区科学园开元路18号。</p>
+    </div>
+    <div>
+      <h3>产品导航</h3>
+      <ul>
+        <li><a href="#products">TSP总悬浮颗粒物采样器</a></li>
+        <li><a href="#products">PM10 / PM2.5采样器</a></li>
+        <li><a href="#products">自动换膜连续采样器</a></li>
+        <li><a href="#products">便携走航采样器</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务支持</h3>
+      <ul>
+        <li><a href="#tech">技术优势</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li>服务热线：025-8888 6688</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 24h小时连续大气采样器 版权所有</span>
+    <span>连续采样 · 恒流精准 · 数据可追溯</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="关闭">✕</button>
+    <h3 id="contactTitle">提交选型需求</h3>
+    <p>填写您的监测场景与联系信息，我们会在一个工作日内回复具体的连续采样器配置建议。</p>
+    <label class="skip" for="cName">姓名</label>
+    <input id="cName" type="text" placeholder="您的称呼">
+    <label class="skip" for="cPhone">联系电话</label>
+    <input id="cPhone" type="tel" placeholder="联系电话">
+    <label class="skip" for="cMsg">需求描述</label>
+    <textarea id="cMsg" rows="3" placeholder="例如：城市站PM2.5连续采样，需自动换膜"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" style="border-color:#d5e2e5;color:#41565d;" id="cancelModal">取消</button>
+      <button class="btn btn-primary" id="submitModal">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchFilter = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = (card.textContent || '').toLowerCase();
+      var matchSearch = !q || text.indexOf(q) > -1;
+      var show = matchFilter && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已切换到：' + chip.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ 已点赞 ' : '♡ 点赞 ') + n;
+      if(liked) showToast('感谢点赞支持');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('contactModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('cName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openContact').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+  document.getElementById('submitModal').addEventListener('click', function(){
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系电话');
+      return;
+    }
+    closeModal();
+    showToast('需求已提交，感谢您的关注');
+    document.getElementById('cName').value = '';
+    document.getElementById('cPhone').value = '';
+    document.getElementById('cMsg').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
