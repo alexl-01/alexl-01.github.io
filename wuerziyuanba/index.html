@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五二资源_高清影视数码工具站_五二资源网</title>
+<meta name="description" content="五二资源是一个专注高清影视与效率工具的数码资源站，提供片单推荐、下载工具、使用教程与在线问答，每日更新精选，帮助用户高效找到所需内容。">
+<meta name="keywords" content="五二资源,五二资源网,五二资源下载,高清影视资源,效率工具">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.wuerzy.example/">
+<meta property="og:title" content="五二资源_高清影视数码工具站_五二资源网">
+<meta property="og:description" content="五二资源专注高清影视与效率工具，提供片单、工具推荐与实用教程，每日更新精选内容。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"五二资源",
+  "alternateName":"五二资源网",
+  "url":"https://www.wuerzy.example/",
+  "description":"五二资源是一个专注高清影视与效率工具的数码资源站，提供片单推荐、下载工具、使用教程与在线问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"五二资源","url":"https://www.wuerzy.example/"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wuerzy.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1b2a4a;
+  --primary-soft:#27406e;
+  --accent:#e8663d;
+  --accent-soft:#fdf0ea;
+  --teal:#1f8a83;
+  --ink:#1c2430;
+  --ink-2:#3d4a5c;
+  --line:#dfe4ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,42,74,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.22rem);}
+p{margin:0 0 1rem;color:var(--ink-2);}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.2rem;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--primary);letter-spacing:.5px;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.site-nav{margin-left:auto;}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--accent);}
+.nav-list a.active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;width:2.9rem;height:2.7rem;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--primary);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+@media (max-width:860px){
+  .nav-toggle{display:flex;}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);}
+  .site-nav.open{display:block;}
+  .nav-list{flex-direction:column;padding:.6rem 1rem 1.1rem;}
+  .nav-list a{padding:.75rem .9rem;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -12%,rgba(31,138,131,.20),transparent 62%),
+    radial-gradient(700px 380px at 8% 110%,rgba(232,102,61,.16),transparent 60%),
+    linear-gradient(160deg,#f7f9fc,#eef2f9);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  color:var(--teal);background:#e6f5f3;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);color:var(--primary);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.1rem);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:11px;font-weight:600;font-size:.96rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(27,42,74,.22);}
+.btn-primary:hover{background:var(--primary-soft);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--primary);}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:2rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.5rem;color:var(--primary);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(27,42,74,.18);border:1px solid #fff;}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+}
+
+/* section base */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head .kicker{font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{position:relative;flex:1 1 240px;min-width:220px;max-width:340px;}
+.search-box input{
+  width:100%;padding:.62rem 2.5rem .62rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(31,138,131,.14);}
+.search-box .ico{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.9rem;}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.25rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cbd5e6;}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8edf5;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,42,74,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem;color:var(--primary);}
+.card-body p{font-size:.9rem;margin-bottom:.8rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:#6b7889;margin-bottom:.75rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .68rem;
+  font-size:.82rem;color:var(--ink-2);transition:all .18s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini:hover{border-color:var(--teal);color:var(--teal);}
+.mini.liked{background:#fdecef;border-color:#f4b7c2;color:#d1425c;}
+.mini.saved{background:#e9f6f4;border-color:#a8dbd6;color:var(--teal);}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split img{border-radius:16px;box-shadow:var(--shadow);}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;}
+.feature-list li{
+  padding:.62rem 0 .62rem 1.9rem;position:relative;color:var(--ink-2);border-bottom:1px dashed var(--line);
+}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:.6rem;color:var(--teal);font-weight:700;
+}
+@media (max-width:820px){.split{grid-template-columns:1fr;}}
+
+/* numbers strip */
+.strip{
+  background:linear-gradient(120deg,var(--primary),#26406b);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.strip b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffd9a0;}
+.strip span{font-size:.88rem;color:#c8d4e8;}
+@media (max-width:760px){.strip{grid-template-columns:repeat(2,1fr);}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--primary);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{padding-bottom:1rem;font-size:.94rem;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* about */
+.about-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3.5vw,2.4rem);box-shadow:var(--shadow);
+}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;margin-top:1.4rem;}
+.about-grid h3{color:var(--teal);font-size:1rem;margin-bottom:.35rem;}
+.about-grid p{font-size:.92rem;margin:0;}
+
+/* footer */
+.site-footer{background:var(--primary);color:#c8d4e8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer a{color:#c8d4e8;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:#ffd9a0;}
+.footer-list{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#9fb0cb;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;display:none;place-items:center;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(27,42,74,.3);z-index:70;transition:background .2s,transform .2s;
+}
+.to-top.show{display:grid;}
+.to-top:hover{background:var(--teal);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="五二资源 首页">
+      <span class="logo-mark">52</span>
+      <span>五二资源</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#guides">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">每日更新的精选资源站</span>
+        <h1>五二资源：把<em>高清观影</em>与效率工具，装进一个站</h1>
+        <p class="hero-lead">五二资源网聚焦高清影视片单、实用数码工具与使用教程，所有条目都经人工整理与核验，分类清晰、检索迅速。无论是想找一部适合周末看的电影，还是想提升电脑与手机的日常效率，都可以在这里快速完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源库</a>
+          <a class="btn btn-ghost" href="#guides">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3200+</b><span>已整理条目</span></div>
+          <div class="stat"><b>26</b><span>细分分类</span></div>
+          <div class="stat"><b>每日</b><span>内容更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" width="900" height="560" alt="五二资源首页主视觉：影院银幕与观影氛围">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Resource Library</span>
+        <h2>五二资源库：按需筛选的精选条目</h2>
+        <p>下方条目覆盖影视片单、影音工具、办公效率与移动应用四类。点击分类标签或输入关键词即可即时过滤，收藏与点赞状态会保留在当前页面，便于后续继续查看。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="film">影视片单</button>
+        <button class="chip" data-cat="tool">影音工具</button>
+        <button class="chip" data-cat="office">办公效率</button>
+        <button class="chip" data-cat="mobile">移动应用</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索五二资源条目…" aria-label="搜索资源条目">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card reveal" data-cat="film" data-title="冬季华语片单 十部适合周末的剧情电影">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="五二资源冬季华语剧情片单推荐封面" loading="lazy">
+            <span class="card-tag">影视片单</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季华语片单：十部适合周末的剧情电影</h3>
+            <p>从旧城故事到公路旅程，按节奏与情绪分组推荐，附适合的观看时段与画面风格说明，方便一次选完整个月的片单。</p>
+            <div class="card-meta"><span>12 月更新</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">♥ <span>128</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/film/winter-chinese-list">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="film" data-title="纪录片片单 自然与城市的双重视角">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=70" alt="五二资源纪录片片单：自然风光与城市视角" loading="lazy">
+            <span class="card-tag">影视片单</span>
+          </div>
+          <div class="card-body">
+            <h3>纪录片片单：自然与城市的双重视角</h3>
+            <p>挑选画质出色、叙事克制的纪实作品，兼顾大屏与移动端观看，附字幕与音轨的选择建议。</p>
+            <div class="card-meta"><span>12 月更新</span><span>·</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">♥ <span>96</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/film/documentary-list">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="tool" data-title="本地播放器横评 四款常用软件画质对比">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=70" alt="五二资源影音工具横评：本地播放器画质设置界面" loading="lazy">
+            <span class="card-tag">影音工具</span>
+          </div>
+          <div class="card-body">
+            <h3>本地播放器横评：四款常用软件画质对比</h3>
+            <p>从色彩还原、字幕脚本与硬件加速三个维度实测，给出不同设备下更稳妥的渲染设置方案。</p>
+            <div class="card-meta"><span>11 月更新</span><span>·</span><span>阅读 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="154">♥ <span>154</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/tool/player-review">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="tool" data-title="字幕处理小工具 时间轴与格式一键转换">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=70" alt="五二资源字幕处理工具介绍：时间轴编辑界面" loading="lazy">
+            <span class="card-tag">影音工具</span>
+          </div>
+          <div class="card-body">
+            <h3>字幕处理小工具：时间轴与格式一键转换</h3>
+            <p>整理外挂字幕常见的编码错乱与时间偏移问题，给出批量处理思路，适合长期做片库整理的用户。</p>
+            <div class="card-meta"><span>11 月更新</span><span>·</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="72">♥ <span>72</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/tool/subtitle-tools">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="office" data-title="笔记体系搭建 三个文件夹管理全年资料">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="五二资源办公效率：桌面笔记与资料管理体系" loading="lazy">
+            <span class="card-tag">办公效率</span>
+          </div>
+          <div class="card-body">
+            <h3>笔记体系搭建：三个文件夹管理全年资料</h3>
+            <p>用极简的目录结构替代复杂的知识库，讲清输入、归档与回顾三个环节的具体做法，上手成本低。</p>
+            <div class="card-meta"><span>12 月更新</span><span>·</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="118">♥ <span>118</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/office/note-system">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="mobile" data-title="移动端离线观看 缓存与存储空间取舍">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=70" alt="五二资源移动应用专题：手机离线缓存与存储管理" loading="lazy">
+            <span class="card-tag">移动应用</span>
+          </div>
+          <div class="card-body">
+            <h3>移动端离线观看：缓存与存储空间取舍</h3>
+            <p>分析不同清晰度下的体积差异，给出通勤与长途两种场景下的缓存策略，减少临时清理的麻烦。</p>
+            <div class="card-meta"><span>11 月更新</span><span>·</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="88">♥ <span>88</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy" data-link="/library/mobile/offline-watch">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配「五二资源」相关条目，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guides">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="kicker">Guides</span>
+          <h2>从检索到落地：五二资源的使用路径</h2>
+          <p>很多访客第一次打开五二资源网时，并不确定该从哪里开始。我们建议按「先定场景、再定工具、最后看教程」的顺序使用站内内容，可以减少反复试错的时间。</p>
+          <ul class="feature-list">
+            <li>先用分类标签锁定大方向，例如影音工具或办公效率，再配合搜索框精确定位。</li>
+            <li>条目说明均包含适用设备与画质信息，便于判断是否符合自己的屏幕条件。</li>
+            <li>涉及批量处理的条目，会附带风险提示与备份建议，避免误操作造成损失。</li>
+            <li>收藏的内容在同一会话内保持高亮状态，方便对照阅读后统一处理。</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="五二资源使用指南配图：桌面整理与资料筛选过程" loading="lazy" width="800" height="560">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="strip reveal">
+        <div><b>3200+</b><span>已收录条目</span></div>
+        <div><b>98%</b><span>信息完整度</span></div>
+        <div><b>12</b><span>年度专题策划</span></div>
+        <div><b>24h</b><span>反馈处理周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>关于五二资源的常见问题</h2>
+        <p>以下问题来自访客反馈与站内检索热词，整理后按出现频率排序，建议在提交反馈前先阅读。</p>
+      </div>
+
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五二资源的内容多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>条目库每日进行增量补充与状态复核，专题片单通常在每月初集中更新一次。对于工具类条目，出现版本变动或说明过时，会在 48 小时内补充修正记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内条目需要注册账号才能查看吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不需要。五二资源的绝大部分内容对访客直接开放，包括分类筛选、条目说明与使用指南。账号仅用于保存长期收藏与接收专题提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一条资源说明是否可靠？<span class="sign">+</span></button>
+          <div class="faq-a"><p>每条说明都会给出更新时间、适用平台与验证方式。建议优先查看带实测数据的条目，并结合自己的设备条件判断，遇到描述与实际体验不一致的情况，可通过页脚反馈渠道告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五二资源是否提供批量下载工具？<span class="sign">+</span></button>
+          <div class="faq-a"><p>站内不直接分发可执行程序，只对常用工具的功能特点、适用场景与设置方法做整理说明。涉及系统改动的操作，请务必自行备份重要数据并了解其中的风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现条目信息过时怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以直接使用页面底部的反馈入口，注明条目名称与具体问题。我们会安排复核，确认后更新说明并在条目的更新日志中标注修改时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-box reveal">
+        <span class="kicker">About</span>
+        <h2>关于五二资源网</h2>
+        <p>五二资源最初诞生于一个很小的需求：把影视片单和效率工具放在同一处，让检索变得简单。随着访客反馈不断积累，站内逐步形成了分类筛选、条目说明与使用指南三层结构。我们更在意条目的可用性，而不是数量本身，因此每条内容都会标注更新时间与适用条件，并尽量给出可以验证的说明。</p>
+        <p>在内容取舍上，五二资源坚持三条原则：信息可查证、表达不夸张、风险有提示。对于涉及文件管理与系统设置的条目，都会显式提醒备份与兼容性问题。希望每一位来访者都能用较短的时间，找到真正适合自己的那一条。</p>
+        <div class="about-grid">
+          <div><h3>内容取向</h3><p>以实用与可核验为前提，重视条目说明的完整度与更新节奏。</p></div>
+          <div><h3>编辑流程</h3><p>采集、复核、成稿三段式流程，涉及实操的条目均经过二次确认。</p></div>
+          <div><h3>反馈机制</h3><p>访客反馈 24 小时内响应，确认过时信息后 48 小时内完成修订。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>五二资源</h4>
+        <p style="color:#a9b8d0;font-size:.9rem;">专注高清影视片单、影音工具与效率方法的整理与说明，每日维护条目状态，帮助访客用更短的时间找到需要的内容。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul class="footer-list">
+          <li><a href="#library">资源库</a></li>
+          <li><a href="#guides">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <ul class="footer-list">
+          <li><a href="#library">影视片单</a></li>
+          <li><a href="#library">影音工具</a></li>
+          <li><a href="#library">办公效率</a></li>
+          <li><a href="#library">移动应用</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-list">
+          <li><a href="#faq">条目纠错</a></li>
+          <li><a href="#about">内容投稿</a></li>
+          <li><a href="#about">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五二资源 · 五二资源网 内容仅供参考</span>
+      <span>条目更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  function syncNav(){
+    var pos = window.scrollY + 120, current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = activeCat === 'all' || cat === activeCat;
+      var matchQ = q === '' || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢推荐' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var link = location.origin + (copyBtn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('链接：' + link);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
